@@ -7,6 +7,7 @@ import Pricing from "./Pages/Pricing"
 import Projects from "./Pages/Projects"
 import Layout from "./Layout/Layout"
 import OurMission from "./Pages/OurMission"
+import NotFound from "./Pages/NotFound"
 
 
 
@@ -20,6 +21,7 @@ function App() {
         <Route element={<Layout />}>
 
 
+          <Route path="*" element={<NotFound />} />
           <Route path="/" element={<Home />} />
           <Route path="/contact" element={<Contact />} />
           <Route path="/services" element={<Services />} />
