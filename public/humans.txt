@@ -1,0 +1,15 @@
+/* TEAM */
+
+Developer: LiteHuntTech
+Website: https://litehunttech.online
+Location: India
+
+/* SITE */
+
+Built With:
+React
+Vite
+Tailwind CSS
+
+Hosted On:
+Vercel
